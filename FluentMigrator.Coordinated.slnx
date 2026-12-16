@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="global.json" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/FluentMigrator.Coordinated.IntegrationTests/FluentMigrator.Coordinated.IntegrationTests.csproj" Id="cbe9a225-decf-48a7-b91a-ca0c28389717" />
+  </Folder>
+  <Project Path="FluentMigrator.Coordinated/FluentMigrator.Coordinated.csproj" />
+</Solution>
