@@ -12,7 +12,7 @@ variables:
   solution: '**/*.slnx'
   buildPlatform: 'Any CPU'
   buildConfiguration: 'Release'
-  version: '$(name)'
+  version: $(name)
 
 steps:
 - script: echo "Current build number is $(name)"
