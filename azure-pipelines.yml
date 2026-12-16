@@ -12,12 +12,8 @@ variables:
   solution: '**/*.slnx'
   buildPlatform: 'Any CPU'
   buildConfiguration: 'Release'
-  version: $(name)
 
 steps:
-- script: echo "Current build number is $(name)"
-- script: echo "Current build number is $(Build.BuildNumber)"
-- script: echo "Current build number is $(version)"
 
 - task: Assembly-Info-NetCore@3
   inputs:
