@@ -12,6 +12,8 @@ variables:
   buildConfiguration: 'Release'
   version: 8.1.$(Year:yy)$(DayOfYear).$(Build.BuildNumber)
 
+name: $(version)
+
 steps:
 - task: Assembly-Info-NetCore@3
   inputs:
