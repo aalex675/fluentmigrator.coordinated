@@ -10,7 +10,7 @@ variables:
   solution: '**/*.slnx'
   buildPlatform: 'Any CPU'
   buildConfiguration: 'Release'
-  version: '8.1.$(Year:yy)$(DayOfYear).$(Build.BuildNumber)'
+  version: '8.1.$(Year:yy)$(DayOfYear)$(Rev:.r)'
 
 #name: $(version)
 
