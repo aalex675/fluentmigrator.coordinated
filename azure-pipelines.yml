@@ -27,11 +27,11 @@ steps:
     platform: '$(buildPlatform)'
     configuration: '$(buildConfiguration)'
 
-- task: VSTest@3
-  displayName: 'Run tests'
+- task: DotNetCoreCLI@2
   inputs:
-    platform: '$(buildPlatform)'
-    configuration: '$(buildConfiguration)'
+    command: 'run'
+    projects: '**/*Tests.csproj'
+    arguments: '--configuration Release -- --report-trx'
 
 - task: CopyFiles@2
   displayName: 'Stage build output'
