@@ -4,7 +4,7 @@ trigger:
       - main
 
 pool:
-  vmImage: 'ubuntu-latest' # Or 'windows-latest' for WPF/WinForms
+  vmImage: 'windows-latest' # Or 'windows-latest' for WPF/WinForms
 
 variables:
   buildConfiguration: 'Release'
