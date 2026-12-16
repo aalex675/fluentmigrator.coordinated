@@ -10,8 +10,23 @@ variables:
   solution: '**/*.slnx'
   buildPlatform: 'Any CPU'
   buildConfiguration: 'Release'
+  version: 8.1.$(Year:yy)$(DayOfYear).$(Build.BuildNumber)
 
 steps:
+- task: Assembly-Info-NetCore@3
+  inputs:
+    Path: '$(Build.SourcesDirectory)'
+    FileNames: '**/*.csproj'
+    InsertAttributes: false
+    FileEncoding: 'auto'
+    WriteBOM: false
+    VersionNumber: '$(version)'
+    FileVersionNumber: '$(version)'
+    PackageVersion: '$(version)'
+    LogLevel: 'verbose'
+    FailOnWarning: false
+    DisableTelemetry: true
+
 - task: NuGetToolInstaller@1
   displayName: 'Install NuGet'
 
