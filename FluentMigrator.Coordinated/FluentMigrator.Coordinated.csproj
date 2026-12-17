@@ -15,6 +15,7 @@
     <PackageId>FluentMigrator_Coordinated</PackageId>
     <Authors>aalex675</Authors>
     <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/aalex675/fluentmigrator.coordinated</RepositoryUrl>
   </PropertyGroup>
 
   <ItemGroup>
