@@ -12,7 +12,7 @@
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <PackageId>FluentMigratorCoordinated</PackageId>
+    <PackageId>CoordinatedFluentMigrator</PackageId>
     <Authors>aalex675</Authors>
   </PropertyGroup>
 
