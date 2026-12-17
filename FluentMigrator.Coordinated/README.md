@@ -1,6 +1,23 @@
 ﻿Extends FluentMigrator with features to support executing migrations that are coordinated with a base version. This is meant for scenarios where you might have a modular architecture where there is a base set of migrations and modules that are self-contained with their own set of migrations that must be coordinated with the base migrations.
 
-## Usage Example
+# Warning
+The CoordinatedMigrationRunner executes each migration individually, which is different than using FluentMigrator normally. It essentially executes migrations in a loop like:
+```csharp
+foreach (var baseMigration in baseMigrations)
+{
+    // Only applies this single migration
+    baseMigration.MigrateUp(baseMigration.Key);
+
+    // Applies each coordinated migration that is marked to execute after this base migration
+    foreach (var coordinatedMigration in coordinatedMigrationsForThisVersion)
+    {
+        coordinatedMigration.MigrateUp(coordinatedMigration.Key);
+    }
+}
+```
+This means that other features like Maintenance Migrations that are triggered after all tests will not work correctly since they would be executed for each migration that is applied.
+
+# Usage Example
 ### Base Project Migration
 ```csharp
 // In the base project
