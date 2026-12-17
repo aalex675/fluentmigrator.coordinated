@@ -12,8 +12,9 @@
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <PackageId>CoordinatedFluentMigrator</PackageId>
+    <PackageId>FluentMigrator_Coordinated</PackageId>
     <Authors>aalex675</Authors>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
   </PropertyGroup>
 
   <ItemGroup>
