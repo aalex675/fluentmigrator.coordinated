@@ -12,6 +12,8 @@
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageId>FluentMigratorCoordinated</PackageId>
+    <Authors>aalex675</Authors>
   </PropertyGroup>
 
   <ItemGroup>
